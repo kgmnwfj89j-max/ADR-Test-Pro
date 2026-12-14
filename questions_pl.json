@@ -3191,7 +3191,7 @@
     "id": "adr-263",
     "section": "ADR",
     "number": 263,
-    "question": "Przewóz towaru niebezpiecznego UM 1203 w sztukach przesyłki, z kodem ograniczeń „D/E” jest dozwolony w:",
+    "question": "Przewóz towaru niebezpiecznego UN 1203 w sztukach przesyłki, z kodem ograniczeń „D/E” jest dozwolony w:",
     "options": {
       "A": "tunelu oznakowanym tym znakiem z literą B",
       "B": "tunelu oznakowanym tym znakiem z literą E",
@@ -3240,7 +3240,7 @@
     "id": "adr-267",
     "section": "ADR",
     "number": 267,
-    "question": "Przewóz towaru niebezpiecznego UM 1203 w sztukach przesyłki, z kodem ograniczeń „D/E” jest dozwolony w:",
+    "question": "Przewóz towaru niebezpiecznego UN 1203 w sztukach przesyłki, z kodem ograniczeń „D/E” jest dozwolony w:",
     "options": {
       "A": "tunelu oznakowanym tym znakiem z literą E",
       "B": "tunelu oznakowanym tym znakiem z literą D",
