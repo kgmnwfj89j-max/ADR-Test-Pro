@@ -4626,7 +4626,7 @@
     "id": "adr-380",
     "section": "ADR",
     "number": 380,
-    "question": "What does the transport document entry “UN 1203 MOTOR SPIRIT, 3, IT” mean?",
+    "question": "What does the transport document entry “UN 1203 MOTOR SPIRIT, 3, II” mean?",
     "options": {
       "A": "it is a highly corrosive substance",
       "B": "it is a substance assigned to packing group II",
