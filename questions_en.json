@@ -4749,7 +4749,7 @@
     "id": "adr-390",
     "section": "ADR",
     "number": 390,
-    "question": "When transporting UM 1203, which entry in the transport document is correct?",
+    "question": "When transporting UN 1203, which entry in the transport document is correct?",
     "options": {
       "A": "33UN1203, PETROL, 3, II",
       "B": "UN1203, MOTOR SPIRIT, 3, packing group II, (D/E)",
