@@ -4088,7 +4088,7 @@
     "id": "adr-336",
     "section": "ADR",
     "number": 336,
-    "question": "When carrying UN 1205, the correct entry in the transport document is:",
+    "question": "When carrying UN 1203, the correct entry in the transport document is:",
     "options": {
       "A": "33UN1203, PETROL, 3, II — if the route does not pass through tunnels",
       "B": "UN1205, PETROL, packing group II, (D/E)",
