@@ -4088,7 +4088,7 @@
     "id": "adr-336",
     "section": "ADR",
     "number": 336,
-    "question": "Przy transporcie UN 1205, właściwy wpis w dokumencie przewozowym brzmi:",
+    "question": "Przy transporcie UN 1203, właściwy wpis w dokumencie przewozowym brzmi:",
     "options": {
       "A": "33UN1203, BENZYNA, 3, II - w przypadku gdy trasa transportu nie przebiega przez tunele",
       "B": "UN1205, BENZYNA, PG II, (D/E)",
